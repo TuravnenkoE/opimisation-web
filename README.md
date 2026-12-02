@@ -1,2 +1,4 @@
 <h2>Домашние задания</h2>
 <ul><a href= "https://github.com/TuravnenkoE/opimisation-web/blob/main/my-homework/gosts">Госты 19 и 34</ul>
+<h2>лабы</h2>
+<ul><a href = "https://github.com/TuravnenkoE/opimisation-web/blob/main/lb/%D0%9B%D0%B0%D0%B1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_%D0%A2%D1%83%D1%80%D0%B0%D0%B2%D0%BD%D0%B5%D0%BD%D0%BA%D0%BE%E2%84%961.pdf">лр 1</ul>
