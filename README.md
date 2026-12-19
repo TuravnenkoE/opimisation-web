@@ -8,3 +8,5 @@
 <ul><a href = "https://github.com/TuravnenkoE/opimisation-web/blob/main/lb/lr6_seo.md">лаб 6</ul>
 <ul><a href = "https://github.com/TuravnenkoE/opimisation-web/blob/main/lb/lr5.md">лаб 5</ul>
 <ul><a href = "https://github.com/TuravnenkoE/opimisation-web/blob/main/lb/lr4.md">лаб 4</ul>
+<h2>конспекты</h2>
+<ul><a href = "
